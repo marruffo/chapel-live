@@ -41,3 +41,5 @@ On iPhone/iPad Safari, a small dismissible Add to Home Screen tip is shown at mo
 ## Presenter swipe navigation
 
 Swipe left for the next slide and right for the previous slide, in normal or immersive presenter view. On video slides, swipe within the narrow chevron-marked areas along either screen edge; the YouTube player itself keeps its own touch controls. The exit corner and buttons are excluded. A swipe must travel at least 50 pixels, be predominantly horizontal, and finish within 1.2 seconds, so small taps and vertical scrolling do not navigate. Mouse drags work in the same slide areas. Left/right arrow keys and the existing buttons continue to work. Audience gestures never change the shared slide.
+
+Live viewer counts are best-effort on free public MQTT brokers: audience tabs heartbeat every 10 seconds, expire after 40 seconds, and may be delayed by mobile sleep or network loss.
