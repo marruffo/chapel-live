@@ -31,3 +31,9 @@ Use a unique room query plus `test=1` on both presenter and audience URLs, for e
 ### iPhone check
 
 Open an audience link in Safari, tap to enable video, then verify sound, Play/Pause/Restart, image-to-video transitions and a second video. Check portrait and landscape, then background and reopen Safari and use Resync if needed. Test the actual chapel clips beforehand, including any ads or embedding restrictions.
+
+## Full screen on iPhone and other browsers
+
+**Full screen** immediately hides Chapel Live's header, footer and presenter panel. Use the small **×** in the top-right safe area to exit, or Escape on a keyboard. Supported browsers also enter native full screen. If the native request is unavailable or denied, the immersive app layout stays active without an alert. Safari's own address bar cannot be hidden by a webpage.
+
+On iPhone/iPad Safari, a small dismissible Add to Home Screen tip is shown at most once per browser storage. It is never a modal. When launched from the Home Screen (standalone mode), the tip is suppressed; Apple web-app metadata and safe-area insets keep content and the exit control clear of the notch and home indicator. The page remains a single index.html; no service worker or offline video caching is added.
