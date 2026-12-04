@@ -37,3 +37,7 @@ Open an audience link in Safari, tap to enable video, then verify sound, Play/Pa
 **Full screen** immediately hides Chapel Live's header, footer and presenter panel. Use the small **×** in the top-right safe area to exit, or Escape on a keyboard. Supported browsers also enter native full screen. If the native request is unavailable or denied, the immersive app layout stays active without an alert. Safari's own address bar cannot be hidden by a webpage.
 
 On iPhone/iPad Safari, a small dismissible Add to Home Screen tip is shown at most once per browser storage. It is never a modal. When launched from the Home Screen (standalone mode), the tip is suppressed; Apple web-app metadata and safe-area insets keep content and the exit control clear of the notch and home indicator. The page remains a single index.html; no service worker or offline video caching is added.
+
+## Presenter swipe navigation
+
+Swipe left for the next slide and right for the previous slide, in normal or immersive presenter view. On video slides, swipe within the narrow chevron-marked areas along either screen edge; the YouTube player itself keeps its own touch controls. The exit corner and buttons are excluded. A swipe must travel at least 50 pixels, be predominantly horizontal, and finish within 1.2 seconds, so small taps and vertical scrolling do not navigate. Mouse drags work in the same slide areas. Left/right arrow keys and the existing buttons continue to work. Audience gestures never change the shared slide.
