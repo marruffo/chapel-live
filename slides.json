@@ -1,12 +1,17 @@
 {
-  "version": "deck-1796378145606-bzviy4vp",
-  "updatedAt": "2026-12-04T09:55:49.464Z",
+  "version": "deck-1796381035601",
+  "updatedAt": "2026-12-04T10:43:55.601Z",
   "slides": [
     {
       "type": "image",
       "src": "slides/current/deck-1796378145606-bzviy4vp/001.jpg",
       "alt": "8cddbd8c-d1ae-4951-91dd-be3d73def82c.jpeg",
       "eyebrow": "8cddbd8c-d1ae-4951-91dd-be3d73def82c.jpeg"
+    },
+    {
+      "type": "video",
+      "youtubeId": "370mXtieOSU",
+      "title": "YouTube video"
     },
     {
       "type": "image",
