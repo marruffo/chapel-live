@@ -1,18 +1,36 @@
 {
-  "version": "deck-1796256602063-txdaov3i",
-  "updatedAt": "2026-12-03T00:10:03.345Z",
+  "version": "deck-1796378145606-bzviy4vp",
+  "updatedAt": "2026-12-04T09:55:49.464Z",
   "slides": [
     {
       "type": "image",
-      "src": "slides/current/deck-1796256602063-txdaov3i/001.jpg",
-      "alt": "clark-tibbs-oqStl2L5oxI-unsplash.jpg",
-      "eyebrow": "clark-tibbs-oqStl2L5oxI-unsplash.jpg"
+      "src": "slides/current/deck-1796378145606-bzviy4vp/001.jpg",
+      "alt": "8cddbd8c-d1ae-4951-91dd-be3d73def82c.jpeg",
+      "eyebrow": "8cddbd8c-d1ae-4951-91dd-be3d73def82c.jpeg"
     },
     {
       "type": "image",
-      "src": "slides/current/deck-1796256602063-txdaov3i/002.jpg",
-      "alt": "victoria-kubiaki-Tfm9GOO5Krc-unsplash.jpg",
-      "eyebrow": "victoria-kubiaki-Tfm9GOO5Krc-unsplash.jpg"
+      "src": "slides/current/deck-1796378145606-bzviy4vp/002.jpg",
+      "alt": "IMG_5781.jpeg",
+      "eyebrow": "IMG_5781.jpeg"
+    },
+    {
+      "type": "image",
+      "src": "slides/current/deck-1796378145606-bzviy4vp/003.jpg",
+      "alt": "IMG_5758.png",
+      "eyebrow": "IMG_5758.png"
+    },
+    {
+      "type": "image",
+      "src": "slides/current/deck-1796378145606-bzviy4vp/004.jpg",
+      "alt": "IMG_5754.jpeg",
+      "eyebrow": "IMG_5754.jpeg"
+    },
+    {
+      "type": "image",
+      "src": "slides/current/deck-1796378145606-bzviy4vp/005.jpg",
+      "alt": "IMG_5753.jpeg",
+      "eyebrow": "IMG_5753.jpeg"
     }
   ]
 }
